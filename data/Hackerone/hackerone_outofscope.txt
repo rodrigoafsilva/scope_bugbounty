@@ -587,6 +587,9 @@ analytics.boozt.com
 bmp.boozt.com
 kronor.io
 *.vercel.app
+cloud.e.comerica.com
+smallbusiness.comerica.com
+smallbusinessuat.comerica.com
 bus.*.indrive.com
 coaching.supernovas.indrive.com
 servicos.indrive.com
@@ -876,6 +879,7 @@ tenable.com
 community.fastly.com
 connect.fastly.com
 *.krisp.ai
+collateral.krisp.ai
 metabase.krisp.ai
 sdk-docs.krisp.ai
 url5145.krisp.ai
@@ -1174,6 +1178,7 @@ vm.8x8.com
 wavecell.com
 *tiktokv.us
 *us.tiktokv.com
+academy-outbound-ads.tiktok.com
 drama.tiktok.com
 developers.tiktok.com
 p16-bg.tiktokcdn-us.com
@@ -2121,7 +2126,6 @@ svn.dyson.com
 test.oepay.dyson.cn
 view.dyson.com
 dyson.ovh
-hg.weblate.org
 help.lyst.com
 domainkey.kiwi.com
 *.coupons.kiwi.com
