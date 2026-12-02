@@ -607,6 +607,8 @@ status.arkoselabs.com
 careers.abb
 hub.electrification.us.abb.com
 stringsizer.abb.com
+applications.abercrombie.com
+nonmerchvendorprofile.anfcorp.com
 docs.moderntreasury.com
 help.moderntreasury.com
 app.moderntreasury.com
@@ -784,6 +786,14 @@ c21.hk
 century21.hk
 glide.com
 compass.com
+*.at.corporatetools.com
+*.at.two.one.corporatetools.com
+*.corporatetools.com
+*.onlineaccount.net
+*.epik.com
+*.nameliquidate.com
+bitmitigate.epik.com
+tp-nl.epik.com
 staebapp01.allegion.com
 stczpisupplier.allegion.com
 stisupplier.allegion.com
@@ -2524,6 +2534,7 @@ status.gitlab.com
 support.gitlab.com
 translate.gitlab.com
 us-federal-gitlab.com
+authenticator.cursor.sh
 *.plugins.realtime.cloudflare.com
 developers.cloudflare.com
 api.staging.realtime.cloudflare.com

@@ -338,6 +338,12 @@ bus.*.indrive.com
 *.sothebysrealty.com
 *.sqstitle.com
 *.trgc.com
+*.at.corporatetools.com
+*.at.two.one.corporatetools.com
+*.corporatetools.com
+*.onlineaccount.net
+*.epik.com
+*.nameliquidate.com
 *.hel.io
 *.plexlabs.io
 *.koho.ca
@@ -615,7 +621,6 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
