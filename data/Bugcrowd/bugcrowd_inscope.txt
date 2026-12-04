@@ -690,6 +690,9 @@ nordlocker.com
 cloud.nordlocker.com
 *.nordlocker.com
 nordlayer.com
+downloads.nordlayer.com
+latest.xpi
+microsoftedge.microsoft.com
 cp.nordlayer.com
 api.nordlayer.com
 *.nordaccount.com
@@ -865,7 +868,6 @@ pexels.com
 *.pexels.com
 api.pinterest.com
 *.pinterest.com
-microsoftedge.microsoft.com
 addons.mozilla.org
 shffls.com
 pixabay.com
