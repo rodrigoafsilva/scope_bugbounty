@@ -58,6 +58,7 @@
 *.nuinternational.com
 *.nat-a.nubank.com.br
 *.octopus.app
+*.dev.octopus.com
 *.okta.com
 *.trexcloud.com
 *.onetrust.com
@@ -383,7 +384,6 @@ bus.*.indrive.com
 *.travelguard.com
 *.fip.finra.org
 *.matic.network
-*.insight.ly
 *.cvs.com
 *.walgreens.com
 *.hcltechsw.com
