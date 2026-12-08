@@ -376,8 +376,6 @@ ownit.se
 *.bredbandsbolaget.se
 *.europolitan.se
 en.security.tencent.com
-thueringer-foerderportal.eu
-login.aufbaubank.de
 *.vfsevisa.com
 *.onevasco.com
 vfsvisaonline.com
