@@ -90,7 +90,6 @@ sip.*.twilio.com
 accounts.twilio.com
 api.authy.com
 api.segment.io
-segment.com
 api.segmentapis.com
 api.sendgrid.com
 api.stytch.com
@@ -961,6 +960,7 @@ visa.co.nz
 currencycloud.com
 myvisacardportal.com
 visa.com.az
+visa.com.au
 visa.com.ua
 indiairf.visaonline.com
 lac-visa-payments-day.visa.com
@@ -980,7 +980,6 @@ vasdemos.visa.com
 vgov.catalogue.digitalcontrolroom.com
 virpcm.visaonline.com
 visa.co.za
-visa.com.au
 visa.com.jm
 visa.com.mx
 visa.com.ru
@@ -1375,6 +1374,10 @@ hollisterco.com
 odk.otherside.xyz
 *.yuga.com
 *.yugalabs.io
+assets.mudwater.bayc.com
+etherscan.io
+mudwater.bayc.com
+mudwater.game
 app.moderntreasury.com
 cdn.moderntreasury.com
 notion.so
@@ -1419,7 +1422,6 @@ auth.ripio.com
 app.ripio.com
 basescan.org
 bridge.ripio.com
-etherscan.io
 kyc.ripio.com
 platform.ripio.com
 worldscan.org
