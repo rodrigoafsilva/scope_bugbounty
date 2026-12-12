@@ -639,7 +639,6 @@ g.*.slackhq.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
-*.it.datacamp.com
 *.snapshooter.com
 *.db.ondigitalocean.com
 *.db1.ondigitalocean.com
@@ -679,7 +678,6 @@ g.*.slackhq.com
 *aso.ripe.net
 *nro.ripe.net
 *.ripe.net
-*.randstad.in
 *.newyorkredbulls.com
 *.event.sbb.ch
 *.red.sqills.team

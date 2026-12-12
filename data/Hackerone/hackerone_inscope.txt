@@ -1610,7 +1610,6 @@ zooplus.net
 secure.newegg.com
 pmtcards.newegg.com
 secure.newegg.ca
-sellingpilot.com
 *.krisp.ai
 account.krisp.ai
 analytics.krisp.ai
@@ -2347,6 +2346,7 @@ device.marriott.com
 editionhotels.com
 eidhelp.marriott.com
 esupplier.marriott.com
+glpp.marriott.com
 help.marriott.com
 homes-and-villas.marriott.com
 hotshoppeservices.com
