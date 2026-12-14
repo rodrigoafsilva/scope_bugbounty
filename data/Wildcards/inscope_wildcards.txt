@@ -937,6 +937,9 @@ sip.*.twilio.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -1111,8 +1114,6 @@ sip.*.twilio.com
 *.tweakimg.net
 *.kwsdose.be
 *.playuzleuven.be
-*.topperpay.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk
