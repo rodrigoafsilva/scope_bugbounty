@@ -668,14 +668,10 @@ g.*.slackhq.com
 *.ripe.net
 *.newyorkredbulls.com
 *.event.sbb.ch
-*.red.sqills.team
-booking.*.cloud.sqills
-booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-*.uphodl.com
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net

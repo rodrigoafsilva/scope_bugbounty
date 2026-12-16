@@ -1108,8 +1108,6 @@ sip.*.twilio.com
 *.vintia.com
 *.wecosystem.com
 *.app.spacelift.dev
-*.sqills.com
-*.sqills.team
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
@@ -1142,8 +1140,6 @@ sip.*.twilio.com
 *.tweakimg.net
 *.kwsdose.be
 *.playuzleuven.be
-*.topperpay.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk
@@ -1600,8 +1596,6 @@ lululemon.co.kr
 lululemon.co.nz
 lululemon.co.uk
 crateandbarrel.me
-api-prod.thatconceptstore.com
-thatconceptstore.com
 cb2.ae
 allsaints.me
 lululemon.me
@@ -4244,11 +4238,6 @@ online.s-pankki.fi
 flickr.com
 modefestival.com
 whatismode.com
-developer.matomo.org
-plugins.matomo.org
-matomo.cloud
-username.matomo.cloud
-matomo.org
 logitech.com
 accounts.logi.com
 sandbox.accounts.logi.com
@@ -4436,6 +4425,7 @@ travel.crypto.com
 web.crypto.com
 goodrx.com
 m.goodrx.com
+scriptdrop.co
 api.ort-one-pingone.com
 apps.ort-one-pingone.com
 auth.ort-one-pingone.com
@@ -5760,19 +5750,6 @@ random.uzleuven.be
 teststs.uzleuven.be
 w1.uzleuven.be
 cardsonlinetst.azdiest.be
-portal.enterprise.uphold.com
-api.portal.enterprise.uphold.com
-wallet-sandbox.uphold.com
-api-sandbox.uphold.com
-docs.uphold.com
-app.sandbox.topperpay.com
-api.sandbox.topperpay.com
-graphql.sandbox.topperpay.com
-docs.topperpay.com
-topperpay.com
-api.enterprise.sandbox.uphold.com
-uatcms.optimuscards.com
-uphold.com
 player.vrt.be
 profiel.vrt.be
 sporza.be

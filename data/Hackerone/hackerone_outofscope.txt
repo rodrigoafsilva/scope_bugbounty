@@ -605,9 +605,6 @@ analytics.boozt.com
 bmp.boozt.com
 kronor.io
 *.vercel.app
-cloud.e.comerica.com
-smallbusiness.comerica.com
-smallbusinessuat.comerica.com
 bus.*.indrive.com
 coaching.supernovas.indrive.com
 servicos.indrive.com
@@ -1672,11 +1669,6 @@ links.flickr.com
 parkorbird.flickr.com
 stage.guce.flickr.com
 trunk.guce.flickr.com
-api.matomo.org
-forum.matomo.org
-matomo.org
-plugins.matomo.org
-shop.matomo.org
 *.capturis.com
 *.igear.coop
 *.nisc-mic.coop
