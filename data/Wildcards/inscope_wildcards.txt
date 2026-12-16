@@ -38,9 +38,6 @@
 *.chmfin.com
 *.chimebank.com
 *.saltlabs.com
-*.meraki.com
-*.ikarem.io
-*.network-auth.com
 *.wien.gv.at
 *.magwien.gv.at
 *.gesundheitsverbund.at
@@ -1129,9 +1126,7 @@ sip.*.twilio.com
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
@@ -1139,8 +1134,6 @@ sip.*.twilio.com
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.kwsdose.be
-*.playuzleuven.be
 *.topperpay.com
 *.uphold.com
 *.vtm.be

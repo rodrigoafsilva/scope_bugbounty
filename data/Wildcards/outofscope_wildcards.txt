@@ -15,8 +15,6 @@
 *.test.taxify.eu
 *.freshdesk.com
 *.bullish.com
-*.cisco.com
-*.workflows.meraki.com
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
