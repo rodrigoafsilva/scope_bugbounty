@@ -574,7 +574,6 @@ consumer.finicityreports.com
 pioneer.truata.com
 matlab.mathworks.com
 mattermost.com
-*.cloud.mattermost.com
 mgm.mo
 *.mgm.mo
 booking.mgm.mo
@@ -1086,19 +1085,6 @@ platform.infiniteathlete.ai
 *.teslamotors.com
 *.solarcity.com
 *.teslainsuranceservices.com
-manager.thefork.com
-widget.thefork.com
-api.thefork.io
-secure.thefork.com
-payment.lafourchette.com
-theforkmanager.com
-thefork.com
-api.thefork.com
-api-ws.thefork.com
-m.thefork.com
-blog.thefork.com
-*.tools.thefork.tech
-restaurant-information.com
 open.sincera.io
 desk.thetradedesk.com
 api.thetradedesk.com
@@ -1307,7 +1293,6 @@ qnrs.vintedgo.com
 aim-marketplace.vinted.com
 *.integrations.vintedgo.com
 gemstash-integrations.vintedgo.com
-*.volkswagen.de
 vwfs.de
 vwfs.com
 vwfs.pl

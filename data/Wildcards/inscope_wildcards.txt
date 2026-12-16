@@ -146,7 +146,6 @@ casino.*.betmgm.com
 *.playlist.link
 *.mylink.page
 *.lululemon.com
-*.cloud.mattermost.com
 *.mgm.mo
 *.booking.mgm.mo
 *.jobs.mgm.mo
@@ -258,7 +257,6 @@ casino.*.betmgm.com
 *.teslamotors.com
 *.solarcity.com
 *.teslainsuranceservices.com
-*.tools.thefork.tech
 *.prod.uidapi.com
 *.thetradedesk.com
 *.adsrvr.org
@@ -283,7 +281,6 @@ casino.*.betmgm.com
 *.viatorinc.com
 *.viator.com
 *.integrations.vintedgo.com
-*.volkswagen.de
 *.transferwise.com
 *.wise.com
 *.wise-sandbox.com
@@ -1108,6 +1105,8 @@ sip.*.twilio.com
 *.vintia.com
 *.wecosystem.com
 *.app.spacelift.dev
+*.sqills.com
+*.sqills.team
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
@@ -1130,7 +1129,9 @@ sip.*.twilio.com
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
+*.truelayer.cloud
 *.truelayer.com
+*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
@@ -1140,6 +1141,8 @@ sip.*.twilio.com
 *.tweakimg.net
 *.kwsdose.be
 *.playuzleuven.be
+*.topperpay.com
+*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk
@@ -1198,8 +1201,8 @@ sip.*.twilio.com
 *.api.vimla.se
 *.foretagsportalen.telenor.se
 *.mittforetag.telenor.se
-*.inpli.se
 *.telenorinpli.se
+*.inpli.se
 *.telenor.se
 *.vimla.work
 *.vimla.se

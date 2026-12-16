@@ -137,8 +137,6 @@ awverify.*.mortgagechoice.com
 *.mobile.uscc.com
 *.moengage.com
 *.engage.tesla.com
-*.myfourchette.com
-*.lafourchette.rest
 argocd.*.uidapi.com
 *.skilljarapp.com
 *.smartling.com
@@ -451,7 +449,6 @@ bus.*.indrive.com
 *.wlnp.att.com
 *.workdayinfortraining.att.com
 *tworks-att.com
-*solidus.io
 *.citymapper.com
 *.drivewithvia.com
 *.criticalstack.com
@@ -647,6 +644,10 @@ g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
@@ -668,10 +669,14 @@ g.*.slackhq.com
 *.ripe.net
 *.newyorkredbulls.com
 *.event.sbb.ch
+*.red.sqills.team
+booking.*.cloud.sqills
+booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
+*.uphodl.com
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net

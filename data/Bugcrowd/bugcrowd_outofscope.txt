@@ -744,14 +744,6 @@ shop.eu.teslamotors.com
 service.tesla.com
 service.tesla.cn
 maxwell.com
-*.myfourchette.com
-myfourchette.com
-website.theforkmanager.com
-*.lafourchette.rest
-login.theforkmanager.com
-developer.thefork.io
-module.thefork.com
-lafourchette.com
 investors.thetradedesk.com
 ask.thetradedesk.com
 thetradedeskedgeacademy.com
@@ -832,7 +824,6 @@ partnerresources.viator.com
 api.tapayments.com
 *.rc.viatorinc.com
 mam.viator.com
-erwin.volkswagen.de
 theplaymania.com
 *.web.com
 *.register.com
