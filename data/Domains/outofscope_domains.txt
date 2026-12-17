@@ -55,6 +55,8 @@ blog.aurory.io
 sentry.io
 arbiscan.io
 ws.aurorynet.dev.aurory.io
+solscan.io
+rpc.aurorynet.dev.aurory.io
 auth0.auth0.com
 manage.auth0.com
 accounts.auth0.com
@@ -2854,15 +2856,6 @@ mail.gamma.be
 mail.gamma.nl
 mail.karwei.nl
 trismegistos.org
-dev.kinepolis.com
-helpdesk.landmarkcinemas.com
-jobs.kinepolis.com
-l.kinepolis.com
-openx.kinepolis.com
-shop.kinepolis.be
-shop.kinepolis.es
-shop.kinepolis.fr
-shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -2909,10 +2902,9 @@ demovehicles.rivian.com
 feedback.rivian.com
 internalshop.rivian.com
 media.rivian.com
+offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 careers.sqills.com
 welcome.sqills.com
