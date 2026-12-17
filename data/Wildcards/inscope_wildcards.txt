@@ -566,13 +566,6 @@ sip.*.twilio.com
 *.xunkids.com
 *.youpin.cn
 *.zmifi.com
-*.reddit.com
-*.redditblog.com
-*.reddithelp.com
-*.redditinc.com
-*.redditmedia.com
-*.snooguts.net
-*.spiketrap.io
 *.earlywarning.com
 *.zelle.com
 *.zellepay.com
@@ -742,7 +735,6 @@ sip.*.twilio.com
 *.gsmarkets.at
 *.gsmarkets.be
 *.gsam.com
-*.gspublishing.com
 *.gsselect.com
 *.honestdollar.com
 *.marcus.co.uk
@@ -1042,8 +1034,6 @@ sip.*.twilio.com
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.ninjakiwi.me
-*.nkstatic.com
 *.minggo.io
 *.brightstaffing.be
 *.infino.be
