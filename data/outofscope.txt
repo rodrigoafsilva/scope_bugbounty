@@ -623,7 +623,6 @@ g.*.slackhq.com
 *.allegro.pl
 *.allegro.sk
 *.allegrogroup.com
-*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -1079,6 +1078,7 @@ ir.octopus.com
 shop.octopus.com
 portal.octopus.com
 learning.octopus.com
+roadmap.octopus.com
 personal.trexcloud.com
 1.oktapreview.com
 2.oktapreview.com
