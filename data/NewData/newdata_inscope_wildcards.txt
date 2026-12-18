@@ -8,5 +8,13 @@
 *.kinepolis.nl
 *.landmarkcinemas.com
 *.mjrtheatres.com
-*.ninjakiwi.me
-*.nkstatic.com
+*.kwsdose.be
+*.playuzleuven.be
+*.topperpay.com
+*.uphold.com
+*.deliciousbrains.com
+*.localwp.com
+*.nitropack.io
+*.studiopress.com
+*.wpengine.io
+*.wpesvc.net
