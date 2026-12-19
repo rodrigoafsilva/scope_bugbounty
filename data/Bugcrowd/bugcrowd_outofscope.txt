@@ -5,17 +5,6 @@ consensus2025.coindesk.com
 consensus-hongkong2025.coindesk.com
 data.coindesk.com
 developers.coindesk.com
-aquarium.aiven.io
-uptime.aiven.io
-video.aiven.io
-aiven.io
-*.aiven.fi
-github.com
-*.avns.net
-events.aiven.io
-ideas.aiven.io
-aivenhelp.zendesk.com
-support.aiven.io
 appliger.com
 appliger.atlassian.net
 marketplace.atlassian.com
@@ -70,6 +59,7 @@ sharelock.io
 goextend.io
 support.auth0.com
 community.auth0.com
+github.com
 jobs.coinmarketcap.com
 support.binance
 binance.sg

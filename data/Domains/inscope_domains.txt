@@ -2,12 +2,6 @@ data-api.coindesk.com
 tools-api.cryptocompare.com
 marketplace.atlassian.com
 app.simple-reports.com
-aiven.io
-regatta.aiven.io
-console.aiven.io
-api.aiven.io
-github.com
-falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com
 beta.arlo.com
 mcs.arlo.com
 my.arlo.com
@@ -43,6 +37,7 @@ api.us1.fga.dev
 customers.us1.fga.dev
 play.fga.dev
 webtask.run
+github.com
 auth0.net
 auth0.com
 samltool.io
@@ -4394,10 +4389,6 @@ sbb.ch
 elvetino.ch
 sbbcargo.com
 transsicura.ch
-staging.api.danalock.com
-danalock.com
-staging.airbnb.danalock.com
-api.danalock.com
 socialdeal.nl
 partner.socialdeal.nl
 partner.socialdeal.de

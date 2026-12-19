@@ -1,5 +1,3 @@
-*.aiven.fi
-*.avns.net
 *.arlo.com
 *.integrations.asana.plus
 *.bitbucket.io
@@ -710,15 +708,6 @@ consensus2025.coindesk.com
 consensus-hongkong2025.coindesk.com
 data.coindesk.com
 developers.coindesk.com
-aquarium.aiven.io
-uptime.aiven.io
-video.aiven.io
-aiven.io
-github.com
-events.aiven.io
-ideas.aiven.io
-aivenhelp.zendesk.com
-support.aiven.io
 appliger.com
 appliger.atlassian.net
 marketplace.atlassian.com
@@ -770,6 +759,7 @@ sharelock.io
 goextend.io
 support.auth0.com
 community.auth0.com
+github.com
 jobs.coinmarketcap.com
 support.binance
 binance.sg
@@ -3607,8 +3597,6 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 careers.sqills.com
 welcome.sqills.com

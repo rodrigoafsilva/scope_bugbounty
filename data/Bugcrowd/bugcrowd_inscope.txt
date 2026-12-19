@@ -3,12 +3,6 @@ tools-api.cryptocompare.com
 marketplace.atlassian.com
 app.simple-reports.com
 *app.simple-reports.com
-aiven.io
-regatta.aiven.io
-console.aiven.io
-api.aiven.io
-github.com
-falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com
 *.arlo.com
 *.arloxcld.com
 *-prod.arlo.com
@@ -58,6 +52,7 @@ api.us1.fga.dev
 customers.us1.fga.dev
 play.fga.dev
 webtask.run
+github.com
 auth0.net
 auth0.com
 samltool.io
