@@ -1,1 +1,4 @@
-app.onelink.com
+staging.api.danalock.com
+danalock.com
+staging.airbnb.danalock.com
+api.danalock.com
