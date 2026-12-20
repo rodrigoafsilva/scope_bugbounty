@@ -1,4 +1,5 @@
-staging.api.danalock.com
-danalock.com
-staging.airbnb.danalock.com
-api.danalock.com
+aiven.io
+regatta.aiven.io
+console.aiven.io
+api.aiven.io
+falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com

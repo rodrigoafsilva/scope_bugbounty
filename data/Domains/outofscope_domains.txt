@@ -5,6 +5,15 @@ consensus2025.coindesk.com
 consensus-hongkong2025.coindesk.com
 data.coindesk.com
 developers.coindesk.com
+aquarium.aiven.io
+uptime.aiven.io
+video.aiven.io
+aiven.io
+github.com
+events.aiven.io
+ideas.aiven.io
+aivenhelp.zendesk.com
+support.aiven.io
 appliger.com
 appliger.atlassian.net
 marketplace.atlassian.com
@@ -56,7 +65,6 @@ sharelock.io
 goextend.io
 support.auth0.com
 community.auth0.com
-github.com
 jobs.coinmarketcap.com
 support.binance
 binance.sg
@@ -286,7 +294,6 @@ info.lululemon.com
 pnimage.lululemon.com
 pnimages.lululemon.com
 mirror.co
-americangirlmena.com
 about.mattermost.com
 integrations.mattermost.com
 docs.mattermost.com

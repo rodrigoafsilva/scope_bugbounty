@@ -2,6 +2,12 @@ data-api.coindesk.com
 tools-api.cryptocompare.com
 marketplace.atlassian.com
 app.simple-reports.com
+aiven.io
+regatta.aiven.io
+console.aiven.io
+api.aiven.io
+github.com
+falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com
 beta.arlo.com
 mcs.arlo.com
 my.arlo.com
@@ -37,7 +43,6 @@ api.us1.fga.dev
 customers.us1.fga.dev
 play.fga.dev
 webtask.run
-github.com
 auth0.net
 auth0.com
 samltool.io
@@ -372,15 +377,6 @@ lululemon.co.jp
 lululemon.co.kr
 lululemon.co.nz
 lululemon.co.uk
-crateandbarrel.me
-cb2.ae
-allsaints.me
-lululemon.me
-lapi.yellowblocks.me
-shiseido.me
-lego.me
-psychobunny.me
-pacsun.me
 app.magicestimations.com
 sharerewards.com
 vtcprodapi.maf.ae
