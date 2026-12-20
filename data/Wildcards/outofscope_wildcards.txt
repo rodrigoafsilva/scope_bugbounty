@@ -558,6 +558,7 @@ online.*.skybingo.com
 *.wordpress.com
 *wordpress.com
 *.wordpress.org
+*.gocd.org
 *.ruby-lang.org
 *.github.io
 *.ali.zomans.com
