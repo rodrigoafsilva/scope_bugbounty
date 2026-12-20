@@ -1,5 +1,9 @@
-aiven.io
-regatta.aiven.io
-console.aiven.io
-api.aiven.io
-falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com
+crateandbarrel.me
+cb2.ae
+allsaints.me
+lululemon.me
+lapi.yellowblocks.me
+shiseido.me
+lego.me
+psychobunny.me
+pacsun.me
