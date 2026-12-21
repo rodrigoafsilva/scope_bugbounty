@@ -1719,6 +1719,12 @@ towneplacesuites.marriott.com
 vacations.marriott.com
 msg-gateway.marriott.com
 travelagents.marriott.com
+*.flipkart.net
+accounts.myntra.com
+brandhub.flipkart.com
+*.payzippy.com
+retailerhub.flipkart.com
+vendorhub.flipkart.com
 learn.acronis.com
 training.acronis.com
 blog.chain.link
