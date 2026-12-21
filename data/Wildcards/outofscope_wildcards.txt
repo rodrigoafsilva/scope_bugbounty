@@ -15,6 +15,9 @@
 *.test.taxify.eu
 *.freshdesk.com
 *.bullish.com
+*.data.cms.gov
+*.healthcare.gov
+*.cuidadodesalud.gov
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
@@ -584,12 +587,6 @@ online.*.skybingo.com
 *.roomvaluesteam.com
 *.testaroom.cloud
 *.testaroom.com
-*.ubercarshare.com
-*.uberscoot.us
-*.ubertransit.io
-*scaledsolutions.uber.com
-*.uber.com
-*.uber.com.cn
 *.yelp-support.com
 *.boost.livestream.com
 *.cdn.magisto.com

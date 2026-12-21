@@ -550,14 +550,6 @@ lineemup-dev.wnba.com
 lineemup.wnba.com
 lockervision.nba.com
 lockervisionteam.nba.com
-login-dev.nba.com
-login-dev.wnba.com
-login-qa.nba.com
-login-qa.wnba.com
-login-uat.nba.com
-login-uat.wnba.com
-login.nba.com
-login.wnba.com
 longisland-dev.gleague.nba.com
 longisland-qa.gleague.nba.com
 longisland.gleague.nba.com
@@ -780,12 +772,6 @@ downloads.varonis.com
 licensemgmt.varonis.com
 my.varonis.com
 support.varonis.com
-*.klarna.com
-*.klarna.net
-*.klarnacdn.net
-*.pricerunner.com
-portal.playground.klarna.com
-app.klarna.com
 sdk-h1.unico.io
 api.humantoken.unico.app
 backend-sdk.prod.private.unico.run
@@ -951,6 +937,7 @@ capability.prod.innovexperiments.com
 cis.visa.com
 codeofconduct.visa.com
 console.tink.com
+console.production.br.tink.com
 developer.authorize.net
 developer.currencycloud.com
 developer.cybersource.com
@@ -3295,11 +3282,6 @@ ir.bookingholdings.com
 press.priceline.com
 bookingholdings.com
 getaroom.com
-*.uberinternal.com
-*ubereats.com
-*.ubereats.com
-appsec-analysis.uber.com
-uber.com
 *.yelp.com
 *.yelpwifi.com
 yelptop100.com
