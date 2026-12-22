@@ -1,5 +1,5 @@
-*.eua.cms.gov
-*nsa-idr.cms.gov
-*.cms.gov
-*.medicaid.gov
-*.bluebutton.cms.gov
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
+*.truelayer.cloud
+*.truelayer.io

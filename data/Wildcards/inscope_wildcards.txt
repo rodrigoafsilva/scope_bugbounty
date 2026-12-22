@@ -272,8 +272,6 @@ casino.*.betmgm.com
 *.bokuntest.com
 *.api.ua.com
 *.underarmour.cn
-*.unisys.com
-*.unifysquare.com
 *.gtld-servers.net
 *.youcouldbe.com
 *.namestudioforsocial.com
@@ -906,6 +904,9 @@ sip.*.twilio.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -931,7 +932,6 @@ sip.*.twilio.com
 *.techbook.de
 *.travelbook.de
 *.wissen-sie-mehr.de
-*.ticketing.cm.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
@@ -1080,7 +1080,9 @@ sip.*.twilio.com
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
+*.truelayer.cloud
 *.truelayer.com
+*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net

@@ -348,14 +348,6 @@ bus.*.indrive.com
 *.line-of-credit.koho.ca
 *.fastly.net
 *.krisp.ai
-*.fetchcore-cloud.com
-*.mobicontrolcloud.com
-*.profitect.com
-*.rws.reflexisinc.com
-*.rwsofficedepot.reflexisinc.com
-*.zebracard.com
-*medialibrary.zebra.com
-*.reflexisinc.com
 *.clover.com
 *.firstdata.com
 *.fiserv.com
@@ -619,6 +611,10 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -642,6 +638,10 @@ g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
