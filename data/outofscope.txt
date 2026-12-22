@@ -464,7 +464,6 @@ bus.*.indrive.com
 *.zellepay.com
 *.email.instacart.com
 *.unatalabs.com
-*.fndl.dev
 *.gokangu.cl
 *.gokangu.co
 *.gokangu.mx
@@ -620,10 +619,6 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -1735,7 +1730,6 @@ advisoryworld.com
 docs.wallet.tg
 toncenter.walletbot.me
 wallet.helpscoutdocs.com
-affiliates.fanduel.com
 bifrost.singlestore.com
 docs.singlestore.com
 login.internal.singlestore.com
@@ -2687,7 +2681,6 @@ enterprise-status.instacart.com
 atlassian.com
 heyitsinstacart.com
 instacart.careers
-equibase-store.fanduel.com
 appsflyer.com
 crashlytics.com
 help.creditkarma.com
@@ -3593,8 +3586,6 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no

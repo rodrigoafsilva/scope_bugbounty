@@ -2868,12 +2868,6 @@ front.com
 api2.frontapp.com
 dev.frontapp.com
 app.frontapp.com
-support.fanduel.com
-support.tvg.com
-4njbets.com
-4njbets.us.betfair.com
-login-4ngbets.us.betfair.com
-login-4njbets.us.betfair.com
 accounts.creditkarma.com
 api.creditkarma.com
 blog.creditkarma.com
@@ -4402,10 +4396,6 @@ sbb.ch
 elvetino.ch
 sbbcargo.com
 transsicura.ch
-staging.api.danalock.com
-danalock.com
-staging.airbnb.danalock.com
-api.danalock.com
 socialdeal.nl
 partner.socialdeal.nl
 partner.socialdeal.de
