@@ -238,6 +238,10 @@ casino.*.betmgm.com
 *.prd.services.simplisafe.com
 *.prd.aser.simplisafe.com
 *.prd.webapps.simplisafe.com
+*.sc-auth.net
+*.skin.club
+*.cs2.club
+*.usc-auth.net
 *.skyscanner.net
 *.sophos.com
 *.soundcloud.org
@@ -932,6 +936,7 @@ sip.*.twilio.com
 *.techbook.de
 *.travelbook.de
 *.wissen-sie-mehr.de
+*.ticketing.cm.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
@@ -1080,9 +1085,7 @@ sip.*.twilio.com
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net

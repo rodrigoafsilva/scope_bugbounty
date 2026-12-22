@@ -638,10 +638,6 @@ g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
-*.pdq.com
-*.pdq.tools
-*.simplemdm.com
-*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
@@ -2814,8 +2810,6 @@ public.bitmex.com
 research.bitmex.com
 status.bitmex.com
 support.bitmex.com
-onum-labs.com
-onum.com
 blog.thecoalition.com
 security.md
 help.thecoalition.com
@@ -3087,7 +3081,6 @@ svn.dyson.com
 test.oepay.dyson.cn
 view.dyson.com
 dyson.ovh
-hg.weblate.org
 help.lyst.com
 domainkey.kiwi.com
 domainkey.skypicker.com
@@ -3538,7 +3531,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-a.simplemdm.com
 personio.de
 personio.slack.com
 statuspage.personio.de
@@ -3570,6 +3562,8 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
+api.danalock.com
+dev.api.danalock.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no
@@ -3577,18 +3571,6 @@ limonsoda.cl
 trouw.nl
 abonnement.trouw.nl
 actie.trouw.nl
-trust.truelayer.com
-banks.truelayer.com
-careers.truelayer.com
-docs.truelayer.com
-docs.houston.truelayer.com
-truelayer.com
-index.truelayer.com
-info.truelayer.com
-signin.truelayer.com
-support.truelayer.com
-status.truelayer.com
-truelayer.zendesk.com
 elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
@@ -3705,8 +3687,6 @@ acronis.infomaniak.com
 projeqtor.infomaniak.com
 paymaya.com
 api.moneyboxapp.com
-otto.de
-keycloak.apps.otto.de
 checkout-service.paddle.com
 buy.paddle.com
 cyber.gouv.qc.ca
