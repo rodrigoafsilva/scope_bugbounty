@@ -595,15 +595,9 @@ status.*.coinbase.com
 *.concrete5.org
 *.concretecms.com
 *.concretecms.org
-*.glitchthegame.com
-g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -625,7 +619,6 @@ g.*.slackhq.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
-*.monzo.me
 *.nexuzhealth.pro
 *.vectus.in
 *.circula.com
@@ -653,7 +646,6 @@ g.*.slackhq.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-*.uphodl.com
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net
