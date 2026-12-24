@@ -1833,7 +1833,6 @@ api.figma.com
 *.amazon.sa
 *.amazon.se
 *.amazon.sg
-amazon.speech.sim
 amazonpayinsurance.in
 amazonpay.in
 in.amazon.mshop.android.business.shopping

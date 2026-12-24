@@ -232,9 +232,9 @@ casino.*.betmgm.com
 *.prd.services.simplisafe.com
 *.prd.aser.simplisafe.com
 *.prd.webapps.simplisafe.com
-*.sc-auth.net
 *.skin.club
 *.cs2.club
+*.sc-auth.net
 *.usc-auth.net
 *.skyscanner.net
 *.sophos.com
@@ -1009,12 +1009,6 @@ sip.*.twilio.com
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.app.personio-dev.com
-*.app.personio.com
-*.personio-internal.de
-*.personio.tools
-*.personio.de
-*.personiowhistleblowing.com
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
