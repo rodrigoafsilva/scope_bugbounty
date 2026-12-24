@@ -325,6 +325,7 @@ bus.*.indrive.com
 *.sqstitle.com
 *.trgc.com
 *.at.corporatetools.com
+*.at.two.corporatetools.com
 *.at.two.one.corporatetools.com
 *.corporatetools.com
 *.onlineaccount.net
@@ -597,6 +598,10 @@ status.*.coinbase.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -617,9 +622,12 @@ status.*.coinbase.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
+*.monzo.me
 *.nexuzhealth.pro
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
