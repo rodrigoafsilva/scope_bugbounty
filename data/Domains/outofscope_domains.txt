@@ -2358,8 +2358,6 @@ lists.wordpress.org
 status.wordpress.org
 glotpress.blog
 wordpress.tv
-docs.gocd.org
-gocd.org
 cloud.nextcloud.com
 conf.nextcloud.com
 eventyay.com
@@ -2694,10 +2692,7 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
+docs.google.com
 20years.eurid.eu
 changelog.exoscale.com
 exoscalestatus.com
@@ -2749,10 +2744,12 @@ community.monzo.com
 login.internal.monzo.com
 monzo.me
 static.nexuzhealth.com
-pro.nexuzhealth.hn
-nexuzhealth.atlassian.net
-media.nexuzhealth.be
-idp-contact.nexuzhealth.be
+personio.de
+personio.slack.com
+statuspage.personio.de
+support.personio.de
+personio.com
+personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com

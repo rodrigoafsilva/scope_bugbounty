@@ -540,7 +540,6 @@ online.*.skybingo.com
 *.wordpress.com
 *wordpress.com
 *.wordpress.org
-*.gocd.org
 *.ruby-lang.org
 *.github.io
 *.ali.zomans.com
@@ -609,16 +608,14 @@ status.*.coinbase.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
-*.tigrisdata.com
-*.tigrisdata.io
 *.yadifa.eu
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
 *.monzo.me
-*.nexuzhealth.pro
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
