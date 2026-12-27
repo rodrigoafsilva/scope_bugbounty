@@ -540,6 +540,7 @@ online.*.skybingo.com
 *.wordpress.com
 *wordpress.com
 *.wordpress.org
+*.gocd.org
 *.ruby-lang.org
 *.github.io
 *.ali.zomans.com
@@ -3032,6 +3033,8 @@ lists.wordpress.org
 status.wordpress.org
 glotpress.blog
 wordpress.tv
+docs.gocd.org
+gocd.org
 cloud.nextcloud.com
 conf.nextcloud.com
 eventyay.com
