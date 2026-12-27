@@ -216,9 +216,6 @@ mapcreator.here.com
 xyz.api.here.com
 api.naksha.here.com
 interactive.data.api.platform.here.com
-hln.be
-myaccount.hln.be
-*.hln.be
 myaccount.parool.nl
 shop.parool.nl
 parool.nl
