@@ -929,8 +929,6 @@ sip.*.twilio.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
