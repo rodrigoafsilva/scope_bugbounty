@@ -430,7 +430,6 @@ sip.*.twilio.com
 *.capitaloneshopping.com
 *.newegg.ca
 *.newegg.com
-*.krisp.ai
 *.whatnot.com
 *.khealth-test.com
 *.khealth.com
@@ -657,7 +656,6 @@ sip.*.twilio.com
 *.skypoker.com
 *.skyvegas.com
 *.sportinglife.com
-*.bitmex.com
 *.adaptive-shield.com
 *.bionic.ai
 *.crowdstrike.com
@@ -778,7 +776,6 @@ sip.*.twilio.com
 *tequila-api.kiwi.com
 *api.tequila.kiwi.com
 *.plaid.com
-*.prowly.com
 *.semrush.com
 *.semrush.net
 *.quora.com
@@ -824,7 +821,6 @@ sip.*.twilio.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
-*.fetlife.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -929,9 +925,20 @@ sip.*.twilio.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
+*.dpgmedia.be
+*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
+*.docsend.com
+*.dropbox.com
+*.dropboxer.net
+*.dropboxforum.com
+*.dropboxpartners.com
+*.hellofax.com
+*.hellosign.com
+*.helloworks.com
+*.reclaim.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -979,7 +986,6 @@ sip.*.twilio.com
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.libelle.nl
 *.marionnaud.fr
 *.marionnaud.es
 *.marionnaud.paris
@@ -996,8 +1002,6 @@ sip.*.twilio.com
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.monzo.com
-*.prod-ffs.io
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
@@ -1053,6 +1057,10 @@ sip.*.twilio.com
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
+*.weareone.world
+*.stag.tomorrowland.com
+*.stag.weareone.world
+*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net

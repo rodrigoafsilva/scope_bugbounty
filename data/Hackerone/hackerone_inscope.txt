@@ -1619,13 +1619,6 @@ zooplus.net
 secure.newegg.com
 pmtcards.newegg.com
 secure.newegg.ca
-*.krisp.ai
-account.krisp.ai
-analytics.krisp.ai
-api.krisp.ai
-app.krisp.ai
-download.krisp.ai
-krisp.ai
 *.whatnot.com
 api.whatnot.com
 auction-service.whatnot.com
@@ -2515,9 +2508,6 @@ itv7.itv.com
 metrocompetitions.com
 rafflee.co.uk
 super6.skysports.com
-*.bitmex.com
-testnet.bitmex.com
-bitmex.com
 *.adaptive-shield.com
 *.bionic.ai
 *.crowdstrike.com
@@ -2691,9 +2681,6 @@ horizonchase.com
 horizonchase.com.br
 horizonchaseturbo.com
 nexus.live.ucs.on.epicgames.com
-urc-auth-uefn.live.ucs.on.epicgames.com
-urc-uefn.live.ucs.on.epicgames.com
-urc-uefn.livetesting.ucs.on.epicgames.com
 communities.epicgames.com
 fn-commerce-live.eeef.live.use1a.on.epicgames.com
 fngw-svc-ds-livefn.ol.epicgames.net
@@ -2842,7 +2829,6 @@ plaid.com
 *.plaid.com
 production.plaid.com
 secure.plaid.com
-*.prowly.com
 *.semrush.com
 *.semrush.net
 semrush.com
@@ -2983,9 +2969,6 @@ smarttrader.deriv.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
-*.fetlife.com
-fetlife.com
-fetlifemail.com
 *.grab-sure.com
 *.grab.co
 *.grab.com

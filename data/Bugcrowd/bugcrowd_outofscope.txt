@@ -55,6 +55,7 @@ atlassian.net
 jira.com
 support.loom.com
 info.loom.com
+trello.com
 blog.aurory.io
 sentry.io
 arbiscan.io

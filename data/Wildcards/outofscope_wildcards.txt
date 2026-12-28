@@ -336,7 +336,6 @@ bus.*.indrive.com
 *.koho.ca
 *.line-of-credit.koho.ca
 *.fastly.net
-*.krisp.ai
 *.clover.com
 *.firstdata.com
 *.fiserv.com
@@ -548,7 +547,6 @@ online.*.skybingo.com
 *.zomatoportugal.com
 *.blinkit.support
 *.runnr.in
-*.bitlove.co
 *.qms.grab.com
 *.kayakairplanemode.com
 *.basecamphq.com
@@ -609,12 +607,13 @@ status.*.coinbase.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
+*.tigrisdata.com
+*.tigrisdata.io
 *.yadifa.eu
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
-*.monzo.me
 *.vectus.in
 *.cpa.iqoption.com
 *.brightplus.be
