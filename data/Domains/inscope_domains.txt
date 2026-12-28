@@ -31,7 +31,6 @@ chromewebstore.google.com
 confluence.atlassian.com
 sourcetreeapp.com
 npmjs.com
-trello.com
 app.aurory.io
 store.epicgames.com
 store.steampowered.com
@@ -853,6 +852,7 @@ edgeacademy.thetradedesk.com
 api.thousandeyes.com
 app.thousandeyes.com
 thousandeyes.com
+trello.com
 api.trello.com
 butlerfortrello.com
 api.production.cde.tamg.cloud
@@ -4254,8 +4254,8 @@ qualified.com
 api.qualified.com
 access.ripe.net
 lirportal.ripe.net
-business.rivian.com
 rivian.com
+business.rivian.com
 basecamp.rivian.com
 sbb.ch
 elvetino.ch
@@ -4711,6 +4711,11 @@ api.pluralonline.com
 api.pluralpay.in
 pinepg.in
 pluralcheckout.pinepg.in
+one.pinelabs.com
+oneapi.pinelabs.com
+springboard-growthx.prod.pinelabs.com
+springboard.pinelabs.com
+springboardmdp.pinelabs.com
 api.privateinternetaccess.com
 privateinternetaccess.com
 auth-ywh.it.authentification.si.gouv.qc.ca
@@ -4748,7 +4753,7 @@ online.srilankaevisa.lk
 vfs.mioot.com
 vfseu.mioot.com
 indonesiavoa.vfsevisa.id
-vc.tasheer.com
+connect.tasheer.com
 vfsevisa.id
 cicforms.mioot.com
 vfsforms.mioot.com
