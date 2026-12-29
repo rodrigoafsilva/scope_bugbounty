@@ -896,9 +896,6 @@ sip.*.twilio.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -997,6 +994,12 @@ sip.*.twilio.com
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
+*.app.personio-dev.com
+*.app.personio.com
+*.personio-internal.de
+*.personio.tools
+*.personio.de
+*.personiowhistleblowing.com
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
@@ -1063,6 +1066,9 @@ sip.*.twilio.com
 *.tweakimg.net
 *.vtm.be
 *.vtmgo.be
+*.aww.be
+*.water-link.be
+*.mijnwater-link.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
