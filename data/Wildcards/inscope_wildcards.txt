@@ -925,8 +925,6 @@ sip.*.twilio.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
@@ -955,14 +953,6 @@ sip.*.twilio.com
 *exoscale.com
 *.exo.io
 *.internal.exoscale.ch
-*.data.api.platform.here.com
-*.metrics.platform.here.com
-*.platform.here.com
-*.router.hereapi.com
-*.subp-router.hereapi.com
-*.hereapi.com
-*.scbe.api.here.com
-*.here.com
 *.parool.nl
 *.humo.be
 *.iciparisxl.lu
@@ -1070,8 +1060,6 @@ sip.*.twilio.com
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.vtm.be
-*.vtmgo.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw

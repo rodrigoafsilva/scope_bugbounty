@@ -3339,8 +3339,6 @@ texis.itcapital.io
 digi-belgium.be
 api.digi-belgium.be
 digicampus.digimobil.es
-visitors.dpgmedia.be
-cadeau.videoland.com
 actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
@@ -3431,9 +3429,6 @@ elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
-vtmgo.be
-shop.vtm.be
-customerservice.vtm.be
 enterprise.vlerick.com
 enterprise2.vlerick.com
 mastersblog.vlerick.com
