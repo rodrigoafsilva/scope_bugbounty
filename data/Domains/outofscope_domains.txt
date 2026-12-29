@@ -2648,7 +2648,6 @@ support.hackerone.com
 hackeronestatus.com
 1password.com
 support.1password.com
-actie.ad.nl
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com
@@ -2670,10 +2669,6 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 changelog.exoscale.com
@@ -2716,9 +2711,18 @@ trismegistos.org
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
+lsagentrelay.lansweeper.com
+careers.lansweeper.com
+lansweeper.com
 login.liferay.com
 support.lightspark.com
 static.nexuzhealth.com
+personio.de
+personio.slack.com
+statuspage.personio.de
+support.personio.de
+personio.com
+personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com
