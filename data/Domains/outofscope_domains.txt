@@ -915,12 +915,6 @@ rwbaird.com
 careers.msci.com
 docs.stripe.com
 okta.whoop.com
-connect.com
-events.hubspot.com
-ir.hubspot.com
-shop.hubspot.com
-thespot.hubspot.com
-trust.hubspot.com
 arc.net
 company.thebrowser.arc
 about.espnbet.com
@@ -2726,12 +2720,6 @@ community.monzo.com
 login.internal.monzo.com
 monzo.me
 static.nexuzhealth.com
-personio.de
-personio.slack.com
-statuspage.personio.de
-support.personio.de
-personio.com
-personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com
@@ -2820,6 +2808,7 @@ r123.news.atg.se
 r122.news.atg.se
 r121.news.atg.se
 webbshop.atg.se
+cybermalveillance.gouv.fr
 webdev.dana.id
 wp.dana.id
 fiat.dana.id

@@ -11,6 +11,7 @@ r123.news.atg.se
 r122.news.atg.se
 r121.news.atg.se
 webbshop.atg.se
+cybermalveillance.gouv.fr
 webdev.dana.id
 wp.dana.id
 fiat.dana.id
@@ -95,7 +96,6 @@ s3.pub
 acronis.infomaniak.com
 *.infomaniak.com
 projeqtor.infomaniak.com
-*.louisvuitton.com
 paymaya.com
 api.moneyboxapp.com
 *.osp.ovh.com

@@ -296,11 +296,6 @@ sip.*.twilio.com
 *1win.io
 *.bancoplata.mx
 *.platacard.mx
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
-*.hubapi.com
-*.hubspot.com
 *.projectbaseline.com
 *.signalpath.com
 *.verily.com
@@ -954,6 +949,14 @@ sip.*.twilio.com
 *exoscale.com
 *.exo.io
 *.internal.exoscale.ch
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -996,12 +999,6 @@ sip.*.twilio.com
 *.prd.mobilevikings.be
 *.monzo.com
 *.prod-ffs.io
-*.app.personio-dev.com
-*.app.personio.com
-*.personio-internal.de
-*.personio.tools
-*.personio.de
-*.personiowhistleblowing.com
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
@@ -1118,7 +1115,6 @@ sip.*.twilio.com
 *.infomaniak.com
 *.kchat.infomaniak.com
 *.vod2.infomaniak.com
-*.api.louisvuitton.com
 *.soyoustart.com
 *.privateinternetaccess.com
 *.piaservers.com

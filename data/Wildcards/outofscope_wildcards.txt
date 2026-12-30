@@ -234,7 +234,6 @@ argocd.*.uidapi.com
 *.hotmart.com
 *.teachable.com
 *.buildstaging.com
-*.hubspot.com
 *.zipbooks.com
 *.pgs.casino
 *.amazonaws.com
@@ -616,7 +615,6 @@ status.*.coinbase.com
 *.lxc.liferay.com
 *.monzo.me
 *.vectus.in
-*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
@@ -658,7 +656,6 @@ status.*.coinbase.com
 *.infomaniak.cloud
 *.dbaas.infomaniak.cloud
 *.infomaniak.com
-*.louisvuitton.com
 *.osp.ovh.com
 *dev.swapcard.com
 *.play.ownit.se
