@@ -40,6 +40,12 @@ actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
 driessen.nl
+*.tigrisdata.com
+*.tigrisdata.io
+community-dev.dropbox.com
+community-stage.dropbox.com
+community.dropbox.com
+replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 *.yadifa.eu
@@ -91,6 +97,10 @@ kiwa.com
 *.lxc.liferay.com
 login.liferay.com
 support.lightspark.com
+*.monzo.me
+community.monzo.com
+login.internal.monzo.com
+monzo.me
 static.nexuzhealth.com
 *.vectus.in
 *.circula.com

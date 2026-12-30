@@ -607,11 +607,14 @@ status.*.coinbase.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
+*.tigrisdata.com
+*.tigrisdata.io
 *.yadifa.eu
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
+*.monzo.me
 *.vectus.in
 *.circula.com
 *.cpa.iqoption.com
@@ -3345,6 +3348,10 @@ actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
 driessen.nl
+community-dev.dropbox.com
+community-stage.dropbox.com
+community.dropbox.com
+replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 changelog.exoscale.com
@@ -3391,6 +3398,9 @@ qr.kiwa.com
 kiwa.com
 login.liferay.com
 support.lightspark.com
+community.monzo.com
+login.internal.monzo.com
+monzo.me
 static.nexuzhealth.com
 personio.de
 personio.slack.com
