@@ -929,15 +929,6 @@ sip.*.twilio.com
 *.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
-*.docsend.com
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
-*.reclaim.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu

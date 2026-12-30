@@ -40,12 +40,6 @@ actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
 driessen.nl
-*.tigrisdata.com
-*.tigrisdata.io
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 *.yadifa.eu
@@ -94,9 +88,6 @@ trismegistos.org
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
-lsagentrelay.lansweeper.com
-careers.lansweeper.com
-lansweeper.com
 *.lxc.liferay.com
 login.liferay.com
 support.lightspark.com
