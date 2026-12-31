@@ -924,6 +924,7 @@ sip.*.twilio.com
 *.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
+*.volkskrant.nl
 *.docsend.com
 *.dropbox.com
 *.dropboxer.net
@@ -1052,10 +1053,6 @@ sip.*.twilio.com
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
-*.weareone.world
-*.stag.tomorrowland.com
-*.stag.weareone.world
-*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net
