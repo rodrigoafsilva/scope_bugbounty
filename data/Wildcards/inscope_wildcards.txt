@@ -925,15 +925,6 @@ sip.*.twilio.com
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
-*.docsend.com
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
-*.reclaim.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -950,7 +941,6 @@ sip.*.twilio.com
 *exoscale.com
 *.exo.io
 *.internal.exoscale.ch
-*.hln.be
 *.parool.nl
 *.iciparisxl.lu
 *.iciparisxl.nl

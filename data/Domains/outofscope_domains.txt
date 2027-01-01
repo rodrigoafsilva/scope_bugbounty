@@ -2667,10 +2667,6 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 changelog.exoscale.com
@@ -2680,8 +2676,6 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.hln.be
-hln.be
 actie.parool.nl
 parool.nl
 abonnement.parool.nl
@@ -2733,8 +2727,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net

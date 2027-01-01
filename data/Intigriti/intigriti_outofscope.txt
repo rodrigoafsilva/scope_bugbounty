@@ -39,12 +39,6 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
-*.tigrisdata.com
-*.tigrisdata.io
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 *.yadifa.eu
@@ -55,8 +49,6 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.hln.be
-hln.be
 actie.parool.nl
 parool.nl
 abonnement.parool.nl
@@ -115,8 +107,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
