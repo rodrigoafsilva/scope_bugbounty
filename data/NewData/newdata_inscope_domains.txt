@@ -1,5 +1,5 @@
-myaccount.volkskrant.nl
-volkskrant.nl
+dashboard.algolia.com
+algolia.com
 rebl-ai-webchat-postikuori.azurewebsites.net
 api.postikuori.posti.fi
 cms.postikuori.posti.fi

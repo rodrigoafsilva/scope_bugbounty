@@ -2959,6 +2959,10 @@ smarttrader.deriv.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
+*.algolia.net
+*.algolianet.com
+dashboard.algolia.com
+algolia.com
 *.grab-sure.com
 *.grab.co
 *.grab.com

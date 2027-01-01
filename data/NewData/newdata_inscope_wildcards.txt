@@ -1,1 +1,2 @@
-*.volkskrant.nl
+*.algolia.net
+*.algolianet.com

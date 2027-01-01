@@ -816,6 +816,8 @@ sip.*.twilio.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
+*.algolia.net
+*.algolianet.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -950,7 +952,6 @@ sip.*.twilio.com
 *.internal.exoscale.ch
 *.hln.be
 *.parool.nl
-*.humo.be
 *.iciparisxl.lu
 *.iciparisxl.nl
 *.iciparisxl.be
