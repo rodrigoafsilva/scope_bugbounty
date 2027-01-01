@@ -356,6 +356,7 @@ bus.*.indrive.com
 *.contactnow.8x8.com
 *.jitsi.org
 *.sameroom.io
+*.8x8.com
 *tiktokv.us
 *us.tiktokv.com
 *.corebridgefinancial.com
