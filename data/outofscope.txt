@@ -593,7 +593,6 @@ status.*.coinbase.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -3318,7 +3317,6 @@ support.hackerone.com
 hackeronestatus.com
 1password.com
 support.1password.com
-actie.ad.nl
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com
@@ -3349,9 +3347,6 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.parool.nl
-parool.nl
-abonnement.parool.nl
 houseofhr.com
 rebel.houseofhr.com
 autodiscover.innogames.de

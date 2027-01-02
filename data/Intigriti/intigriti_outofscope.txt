@@ -2,8 +2,6 @@
 *.agilebits.com
 support.1password.com
 *.aikido.dev
-actie.ad.nl
-*.axelspringer.com
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com
@@ -49,9 +47,6 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.parool.nl
-parool.nl
-abonnement.parool.nl
 *.swop.com
 houseofhr.com
 rebel.houseofhr.com
